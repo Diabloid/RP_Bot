@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+
+# Ігрові збереження та бекапи
+data/worlds/*/character.json
+data/worlds/*/history.json
+data/worlds/*/settlement.json
+data/worlds/*/*_backup.json

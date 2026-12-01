@@ -1,0 +1,46 @@
+{
+  "basic_info": {
+    "name": "Деревня гоблинов (Пока без названия)",
+    "type": "Деревня",
+    "status": "Начальное обустройство",
+    "technology_tier": "Примитивный (каменный век)",
+    "defense_level": "Базовый"
+  },
+  "demographics": {
+    "population_total": 49,
+    "races": [
+      {"name": "Хобгоблины", "count": 38},
+      {"name": "Бурые Волки", "count": 11}
+    ]
+  },
+  "infrastructure": {
+    "buildings_total": 3,
+    "buildings": [
+      {"name": "Палатка Айвена", "type": "Жилое/Административное", "quantity": 1, "condition": "Временное"},
+      {"name": "Хижина старосты", "type": "Жилое", "quantity": 1, "condition": "Ветхое"},
+      {"name": "Временные хижины", "type": "Жилое", "quantity": 15, "condition": "Ветхое"}
+    ]
+  },
+  "personnel": {
+    "masters_and_specialists": [
+      {"name": "Ригурд", "profession": "Староста", "race": "Хобгоблин"}
+    ],
+    "military_squads": []
+  },
+  "economy": {
+    "treasury": {
+      "platinum": 0,
+      "gold": 0,
+      "silver": 0,
+      "copper": 0
+    },
+    "resources": [
+      {"name": "Древесина", "quantity": 0, "unit": "бревен"},
+      {"name": "Мясо монстров", "quantity": 0, "unit": "кг"}
+    ]
+  },
+  "diplomacy_and_trade": {
+    "alliances": [],
+    "trade_routes": []
+  }
+}
